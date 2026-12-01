@@ -4,6 +4,10 @@ All notable changes to **Royal Donation** will be documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), using the Royal Technologies date-based version scheme (`YY.MM.DD` / `YY.MM.DD.N`).
 
+## [26.12.01.1] - 2026-12-01
+### Improved
+- **About Us Tab & GitHub README Design (`includes/class-settings.php`, `assets/css/admin.css`, `README.md`):** Redesigned the plugin Settings -> About Us view with a branded hero header, feature summary cards, and styled Royal Technologies contact cards (Royal Technologies, `D - 408, Housing Estate, Kushtia -7000`, `info@royaltechbd.com`, `https://www.royaltechbd.com`, `01552333272`), hid the unnecessary Save button on the About tab, and refreshed `README.md` with a structured Features table and Developer & Contact section.
+
 ## [26.12.01] - 2026-12-01
 ### Added
 - **GitHub Auto-Updater (`includes/updater.php`, `royal-donation.json`):** Integrated WordPress native plugin update detection, auto-update toggle support, "View Details" popup metadata, and source folder normalization pointing to `https://github.com/Royal-Technologies/royal-donation`.

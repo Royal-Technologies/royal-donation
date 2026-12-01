@@ -191,15 +191,103 @@ class RD_Settings {
                 </div>
                 <?php endif; ?>
 
-                <?php if ( $active_tab == 'about' ): ?>
+                <?php if ( $active_tab == 'about' ):
+                    $rd_version = defined( 'RD_VERSION' ) ? RD_VERSION : '26.12.01';
+                    $rd_icon    = defined( 'RD_URL' ) ? RD_URL . 'assets/images/royal-donation-icon-128x128.png' : '';
+                ?>
                 <div class="tab-content" style="padding-top: 20px;">
-                    <h3><?php _e('About Us', 'royal-donation'); ?></h3>
-                    <p><?php printf( esc_html__( 'Royal Donation Plugin v%s', 'royal-donation' ), esc_html( defined( 'RD_VERSION' ) ? RD_VERSION : '26.12.01' ) ); ?></p>
+                    <div class="rd-about-container">
+
+                        <div class="rd-about-header">
+                            <div class="rd-about-header-left">
+                                <?php if ( ! empty( $rd_icon ) ): ?>
+                                    <img src="<?php echo esc_url( $rd_icon ); ?>" alt="<?php esc_attr_e( 'Royal Donation', 'royal-donation' ); ?>" class="rd-about-logo">
+                                <?php endif; ?>
+                                <div>
+                                    <h2 class="rd-about-title"><?php esc_html_e( 'Royal Donation', 'royal-donation' ); ?></h2>
+                                    <div class="rd-about-badges">
+                                        <span class="rd-about-version">v<?php echo esc_html( $rd_version ); ?></span>
+                                        <span class="rd-about-free-pill"><?php esc_html_e( '100% Free & Open Source', 'royal-donation' ); ?></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rd-about-header-actions">
+                                <a href="https://github.com/Royal-Technologies/royal-donation" target="_blank" rel="noopener noreferrer" class="rd-about-btn rd-about-btn-ghost">
+                                    <span class="dashicons dashicons-randomize"></span> <?php esc_html_e( 'GitHub Repo', 'royal-donation' ); ?>
+                                </a>
+                                <a href="https://www.royaltechbd.com" target="_blank" rel="noopener noreferrer" class="rd-about-btn rd-about-btn-primary">
+                                    <span class="dashicons dashicons-external"></span> <?php esc_html_e( 'Visit Website', 'royal-donation' ); ?>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="rd-about-section">
+                            <h3><span class="rd-section-icon"><span class="dashicons dashicons-info"></span></span> <?php esc_html_e( 'About This Plugin', 'royal-donation' ); ?></h3>
+                            <p><?php esc_html_e( 'Royal Donation is a free, open-source WordPress donation and fundraising plugin featuring campaign funds with progress tracking, tokenized bKash checkout, analytics charts, printable summary reports, automated donor confirmation emails, and GitHub auto-updates.', 'royal-donation' ); ?></p>
+                        </div>
+
+                        <div class="rd-about-section">
+                            <h3><span class="rd-section-icon"><span class="dashicons dashicons-star-filled"></span></span> <?php esc_html_e( 'Key Features', 'royal-donation' ); ?></h3>
+                            <div class="rd-feature-grid">
+                                <div class="rd-feature-item"><span class="dashicons dashicons-heart"></span> <?php esc_html_e( 'Campaign Funds & Progress Bar', 'royal-donation' ); ?></div>
+                                <div class="rd-feature-item"><span class="dashicons dashicons-money-alt"></span> <?php esc_html_e( 'bKash Tokenized Checkout', 'royal-donation' ); ?></div>
+                                <div class="rd-feature-item"><span class="dashicons dashicons-chart-bar"></span> <?php esc_html_e( 'Chart.js Analytics & Reports', 'royal-donation' ); ?></div>
+                                <div class="rd-feature-item"><span class="dashicons dashicons-email-alt"></span> <?php esc_html_e( 'Automated Donor Emails', 'royal-donation' ); ?></div>
+                                <div class="rd-feature-item"><span class="dashicons dashicons-shortcode"></span> <?php esc_html_e( 'Shortcode Form Embedding', 'royal-donation' ); ?></div>
+                                <div class="rd-feature-item"><span class="dashicons dashicons-update"></span> <?php esc_html_e( 'GitHub Auto-Updates', 'royal-donation' ); ?></div>
+                            </div>
+                        </div>
+
+                        <div class="rd-developer-card">
+                            <div class="rd-developer-top">
+                                <span class="rd-developer-kicker"><?php esc_html_e( 'Developed & Maintained By', 'royal-donation' ); ?></span>
+                                <p class="company-name">Royal Technologies</p>
+                                <p class="company-desc"><?php esc_html_e( 'Professional Web Development, WordPress Plugins & Software Solutions', 'royal-donation' ); ?></p>
+                            </div>
+
+                            <div class="rd-contact-grid">
+                                <div class="rd-contact-card address">
+                                    <span class="rd-contact-icon"><span class="dashicons dashicons-location"></span></span>
+                                    <h4><?php esc_html_e( 'Address', 'royal-donation' ); ?></h4>
+                                    <p>D - 408, Housing Estate,<br>Kushtia -7000</p>
+                                </div>
+                                <div class="rd-contact-card email">
+                                    <span class="rd-contact-icon"><span class="dashicons dashicons-email"></span></span>
+                                    <h4><?php esc_html_e( 'Email', 'royal-donation' ); ?></h4>
+                                    <a href="mailto:info@royaltechbd.com">info@royaltechbd.com</a>
+                                </div>
+                                <div class="rd-contact-card website">
+                                    <span class="rd-contact-icon"><span class="dashicons dashicons-admin-site-alt3"></span></span>
+                                    <h4><?php esc_html_e( 'Website', 'royal-donation' ); ?></h4>
+                                    <a href="https://www.royaltechbd.com" target="_blank" rel="noopener noreferrer">https://www.royaltechbd.com</a>
+                                </div>
+                                <div class="rd-contact-card phone">
+                                    <span class="rd-contact-icon"><span class="dashicons dashicons-phone"></span></span>
+                                    <h4><?php esc_html_e( 'Phone', 'royal-donation' ); ?></h4>
+                                    <a href="tel:01552333272">01552333272</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rd-about-footer">
+                            <?php
+                            printf(
+                                /* translators: 1: plugin version, 2: current year */
+                                esc_html__( 'Royal Donation v%1$s | © %2$s Royal Technologies', 'royal-donation' ),
+                                esc_html( $rd_version ),
+                                esc_html( date( 'Y' ) )
+                            );
+                            ?>
+                        </div>
+
+                    </div>
                 </div>
                 <?php endif; ?>
 
+                <?php if ( $active_tab !== 'about' ): ?>
                 <br><br>
                 <button class="button button-primary" name="rd_save"><?php _e('Save Settings', 'royal-donation'); ?></button>
+                <?php endif; ?>
             </form>
         </div>
 

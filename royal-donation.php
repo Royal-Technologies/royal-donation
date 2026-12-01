@@ -3,7 +3,7 @@
 Plugin Name: Royal Donation
 Plugin URI: https://github.com/Royal-Technologies/royal-donation
 Description: Royal Donation plugin for WordPress with campaign funds, bKash tokenized checkout, analytics dashboard, and automated donor emails.
-Version: 26.12.01
+Version: 26.12.01.1
 Author: Royal Technologies
 Author URI: https://www.royaltechbd.com
 License: GPLv2 or later
@@ -27,7 +27,7 @@ if ( ! defined( 'RD_VERSION' ) ) {
     if ( ! empty( $rd_plugin_data['version'] ) ) {
         define( 'RD_VERSION', $rd_plugin_data['version'] );
     } else {
-        define( 'RD_VERSION', '26.12.01' );
+        define( 'RD_VERSION', '26.12.01.1' );
     }
 }
 
