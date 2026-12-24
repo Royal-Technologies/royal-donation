@@ -5,7 +5,7 @@ Tags: donation, fundraising, bkash, charity, wordpress donation
 Requires at least: 5.8
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 26.12.01.1
+Stable tag: 26.12.24
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -47,6 +47,9 @@ Yes. Royal Donation includes a built-in updater linked to the public GitHub repo
 Yes. Under **Royal Donation -> Settings -> Payment Gateway**, switch Mode to **Sandbox** and enter your bKash sandbox credentials before switching to **Live**.
 
 == Changelog ==
+
+= 26.12.24 =
+* Improvement: Updated About page to use the centralized Royal Hub Showcase client with 24h caching, offline fallback, live stats (26+ plugins, 13+ Laravel suites), promo banner support, and updated brand hero layout.
 
 = 26.12.01.1 =
 * Improvement: Redesigned the Settings -> About Us tab (`includes/class-settings.php`, `assets/css/admin.css`) with a modern hero header, key feature cards, and Royal Technologies contact details, and updated `README.md` with the full Developer & Contact table.
